@@ -1,0 +1,20 @@
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "minishop-tblocker"
+version = "1.0.0"
+description = "Torrent blocker webhook plugin with escalating sanctions and auto-unban for Remnawave Minishop"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.entry-points."minishop.plugins"]
+tblocker = "minishop_tblocker.plugin:plugin"
+
+[tool.setuptools.packages.find]
+where = ["backend"]
+
+[tool.setuptools.package-data]
+minishop_tblocker = ["locales/*.json"]
